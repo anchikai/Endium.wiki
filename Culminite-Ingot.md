@@ -16,6 +16,7 @@ Culminite ingots are crafting materials used to make culminite tools, weapons, a
 
 ### Smithing ingredient
 Culminite ingots can be used on a [smithing table](https://minecraft.fandom.com/wiki/Smithing_table) to upgrade chromium items to culminite items. Data such as durability, enchantments, and custom names are preserved.
+
 ![smithing](https://user-images.githubusercontent.com/95461402/236706813-09ee1d90-8846-4c81-9479-db717a31c284.gif)
 
 ### Repairing
