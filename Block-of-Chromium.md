@@ -1,4 +1,4 @@
-A **block of iron** is a precious [metal](https://minecraft.fandom.com/wiki/Metal) block equivalent to nine [chromium ingots]().
+A **block of chromium** is a precious [metal](https://minecraft.fandom.com/wiki/Metal) block equivalent to nine [chromium ingots]().
 
 ## Obtaining
 ### Breaking
