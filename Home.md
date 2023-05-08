@@ -72,15 +72,15 @@
 [Lungwort Flower](https://github.com/anchikai/Endium/wiki/Lungwort-Flower)
 
 ## Items
-[Chromium Shovel](https://github.com/anchikai/Endium/wiki/Chromium-Shovel)
+[Chromium Sword](https://github.com/anchikai/Endium/wiki/Chromium-Sword)
 
 [Chromium Pickaxe](https://github.com/anchikai/Endium/wiki/Chromium-Pickaxe)
 
 [Chromium Axe](https://github.com/anchikai/Endium/wiki/Chromium-Axe)
 
-[Chromium Hoe](https://github.com/anchikai/Endium/wiki/Chromium-Hoe)
+[Chromium Shovel](https://github.com/anchikai/Endium/wiki/Chromium-Shovel)
 
-[Chromium Sword](https://github.com/anchikai/Endium/wiki/Chromium-Sword)
+[Chromium Hoe](https://github.com/anchikai/Endium/wiki/Chromium-Hoe)
 
 [Chromium Shield](https://github.com/anchikai/Endium/wiki/Chromium-Shield)
 
@@ -96,15 +96,15 @@
 
 [Chromium Ingot](https://github.com/anchikai/Endium/wiki/Chromium-Ingot)
 
-[Endium Shovel](https://github.com/anchikai/Endium/wiki/Endium-Shovel)
+[Endium Sword](https://github.com/anchikai/Endium/wiki/Endium-Sword)
 
 [Endium Pickaxe](https://github.com/anchikai/Endium/wiki/Endium-Pickaxe)
 
 [Endium Axe](https://github.com/anchikai/Endium/wiki/Endium-Axe)
 
-[Endium Hoe](https://github.com/anchikai/Endium/wiki/Endium-Hoe)
+[Endium Shovel](https://github.com/anchikai/Endium/wiki/Endium-Shovel)
 
-[Endium Sword](https://github.com/anchikai/Endium/wiki/Endium-Sword)
+[Endium Hoe](https://github.com/anchikai/Endium/wiki/Endium-Hoe)
 
 [Endium Trident](https://github.com/anchikai/Endium/wiki/Endium-Trident)
 
@@ -126,15 +126,15 @@
 
 [Echopearl](https://github.com/anchikai/Endium/wiki/Echopearl)
 
-[Culminite Shovel](https://github.com/anchikai/Endium/wiki/Culminite-Shovel)
+[Culminite Sword](https://github.com/anchikai/Endium/wiki/Culminite-Sword)
 
 [Culminite Pickaxe](https://github.com/anchikai/Endium/wiki/Culminite-Pickaxe)
 
 [Culminite Axe](https://github.com/anchikai/Endium/wiki/Culminite-Axe)
 
-[Culminite Hoe](https://github.com/anchikai/Endium/wiki/Culminite-Hoe)
+[Culminite Shovel](https://github.com/anchikai/Endium/wiki/Culminite-Shovel)
 
-[Culminite Sword](https://github.com/anchikai/Endium/wiki/Culminite-Sword)
+[Culminite Hoe](https://github.com/anchikai/Endium/wiki/Culminite-Hoe)
 
 [Culminite Helmet](https://github.com/anchikai/Endium/wiki/Culminite-Helmet)
 
@@ -152,14 +152,19 @@
 
 [Amaranth Boat with Chest](https://github.com/anchikai/Endium/wiki/Amaranth-Boat-with-Chest)
 
+## Enchantments
+[Reach](https://github.com/anchikai/Endium/wiki/Reach)
+
+[Stasis](https://github.com/anchikai/Endium/wiki/Stasis)
+
+## Biomes
+[Dusty Wastes](https://github.com/anchikai/Endium/wiki/Dusty-Wastes)
+
+[Melancho](https://github.com/anchikai/Endium/wiki/Melancho)
+
 ## Structures
 [Barren Temple](https://github.com/anchikai/Endium/wiki/Barren-Temple)
 
 [Camp Site](https://github.com/anchikai/Endium/wiki/Camp-Site)
 
 [Endium Mine](https://github.com/anchikai/Endium/wiki/Endium-Mine)
-
-## Enchantments
-[Reach](https://github.com/anchikai/Endium/wiki/Reach)
-
-[Stasis](https://github.com/anchikai/Endium/wiki/Stasis)
