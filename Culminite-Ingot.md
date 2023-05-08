@@ -4,20 +4,25 @@ Culminite ingots are items obtained from crafting [chromium ingots](https://gith
 Culminite ingots are obtained by crafting [chromium ingots](https://github.com/anchikai/Endium/wiki/Chromium-Ingot), a [netherite ingot](https://minecraft.fandom.com/wiki/Netherite_Ingot), a [endium ingot](https://github.com/anchikai/Endium/wiki/Endium-Ingot), and a [block of diamond](https://minecraft.fandom.com/wiki/Block_of_Diamond) together.
 
 ### Crafting
-![recipe_1](https://user-images.githubusercontent.com/95461402/236705959-91c66e5a-aa2f-4cda-8e2c-3bd0cc31a876.png)
-
-![recipe_2](https://user-images.githubusercontent.com/95461402/236705962-08a4ae19-8e71-4255-8797-456e9c98970a.png)
+|**Ingredients**|**[Crafting](https://minecraft.fandom.com/wiki/Crafting) recipe**|
+|:---:|:---:|
+|[Endium Ingot](https://github.com/anchikai/Endium/wiki/Endium-Ingot) + [Chromium Ingot](https://github.com/anchikai/Endium/wiki/Chromium-Ingot) + [Block of Diamond](https://minecraft.fandom.com/wiki/Block_of_Diamond) + [Netherite Ingot](https://minecraft.fandom.com/wiki/Netherite_Ingot)|![recipe_1](https://user-images.githubusercontent.com/95461402/236705959-91c66e5a-aa2f-4cda-8e2c-3bd0cc31a876.png)|
+|[Block of Culminite](https://github.com/anchikai/Endium/wiki/Block-of-Culminite)|![recipe_2](https://user-images.githubusercontent.com/95461402/236705962-08a4ae19-8e71-4255-8797-456e9c98970a.png)|
 
 ## Usage
 Culminite ingots are crafting materials used to make culminite tools, weapons, and armor.
 
 ### Crafting ingredient
-![ingredient_1](https://user-images.githubusercontent.com/95461402/236706021-660ffe1c-7a7a-44f0-b5ec-5b3a78e787b3.png)
+|**Name**|**Ingredients**|**[Crafting](https://minecraft.fandom.com/wiki/Crafting) recipe**|
+|:---:|:---:|:---:|
+|**[Block of Culminite](https://github.com/anchikai/Endium/wiki/Block-of-Culminite)**|**Culminite Ingot**|![ingredient_1](https://user-images.githubusercontent.com/95461402/236706021-660ffe1c-7a7a-44f0-b5ec-5b3a78e787b3.png)|
 
 ### Smithing ingredient
 Culminite ingots can be used on a [smithing table](https://minecraft.fandom.com/wiki/Smithing_table) to upgrade chromium items to culminite items. Data such as durability, enchantments, and custom names are preserved.
 
-![smithing](https://user-images.githubusercontent.com/95461402/236706813-09ee1d90-8846-4c81-9479-db717a31c284.gif)
+|**Ingredients**|**[Smithing](https://minecraft.fandom.com/wiki/Smithing_Table) recipe**|**Description**|
+|:---:|:---:|:---:|
+|Any [chromium](https://github.com/anchikai/Endium/wiki/Chromium-Ingot) gear + **Culminite Ingot**|![smithing](https://user-images.githubusercontent.com/95461402/236706813-09ee1d90-8846-4c81-9479-db717a31c284.gif)|‌[*until [JE 1.20](https://minecraft.fandom.com/wiki/Java_Edition_1.20)*]|
 
 ### Repairing
 Culminite ingots are the repair items for the culminite [tier](https://minecraft.fandom.com/wiki/Tier) and [armor material](https://minecraft.fandom.com/wiki/Armor_material), and thus can be used to [repair](https://minecraft.fandom.com/wiki/Item_repair) the following items in an [anvil](https://minecraft.fandom.com/wiki/Anvil):
