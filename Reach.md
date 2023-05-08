@@ -1,4 +1,4 @@
-Reach is an [enchantment](https://minecraft.fandom.com/wiki/Enchantment) applied to a [chestplate](https://minecraft.fandom.com/wiki/Chestplate) or [elytra](https://minecraft.fandom.com/wiki/Elytra) that increases block reach and attack range.
+**Reach** is an [enchantment](https://minecraft.fandom.com/wiki/Enchantment) applied to a [chestplate](https://minecraft.fandom.com/wiki/Chestplate) or [elytra](https://minecraft.fandom.com/wiki/Elytra) that increases block reach and attack range.
 
 ## Usage
 Each level of Reach adds 1 extra block reach and attack range.
