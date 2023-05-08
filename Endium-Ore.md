@@ -10,7 +10,7 @@ Endium ore drops itself if mined by a diamond, netherite, endium, or culminite [
 |Block|![endium_ore](https://user-images.githubusercontent.com/95461402/236886693-617f3ecf-e025-4054-bb32-6e99f51fd5cc.png) Endium Ore|
 |:---:|:---:|
 |Hardness|30|
-|Tool|![image](https://user-images.githubusercontent.com/95461402/236886139-63947f5c-2791-4e7b-ba5e-f899a27e691d.png) ![endium_pickaxe](https://user-images.githubusercontent.com/95461402/236886322-8434deb6-4690-4ea1-ba5a-29c499fce270.png) ![culminite_pickaxe](https://user-images.githubusercontent.com/95461402/236886390-409b7a0c-b87b-4346-83a7-bdaa9d6f3929.png)|
+|Tool|![diamond_pickaxe](https://user-images.githubusercontent.com/95461402/236886139-63947f5c-2791-4e7b-ba5e-f899a27e691d.png) ![netherite_pickaxe](https://user-images.githubusercontent.com/95461402/236915915-6c83ff77-e832-4ec5-a742-1bfbe422dd74.png) ![endium_pickaxe](https://user-images.githubusercontent.com/95461402/236886322-8434deb6-4690-4ea1-ba5a-29c499fce270.png) ![culminite_pickaxe](https://user-images.githubusercontent.com/95461402/236886390-409b7a0c-b87b-4346-83a7-bdaa9d6f3929.png)|
 ||[Breaking](https://minecraft.fandom.com/wiki/Breaking) time|
 |Default|150|
 |Wooden|75|
